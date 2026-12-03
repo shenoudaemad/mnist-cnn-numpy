@@ -1,0 +1,5 @@
+epoch 1/4  loss=0.3845  train_acc=0.8800  test_acc=0.9505  (12s)
+epoch 2/4  loss=0.1125  train_acc=0.9666  test_acc=0.9520  (23s)
+epoch 3/4  loss=0.0792  train_acc=0.9752  test_acc=0.9670  (34s)
+epoch 4/4  loss=0.0600  train_acc=0.9814  test_acc=0.9770  (46s)
+FINAL test accuracy: 0.9770
