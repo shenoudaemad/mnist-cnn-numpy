@@ -34,6 +34,26 @@ Input 1x28x28
   Softmax cross-entropy
 ```
 
+## Run the app (ready to use)
+
+Draw a digit with your mouse or finger and the from-scratch CNN predicts it live (works offline, trained weights are in the repo).
+
+```bash
+git clone https://github.com/shenoudaemad/mnist-cnn-numpy
+cd mnist-cnn-numpy
+./run_app.sh          # Windows: double-click run_app.bat
+```
+
+That creates a virtualenv, installs the requirements and starts the app. Open the printed
+address (usually http://127.0.0.1:7860) in your browser. Or do it by hand:
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Needs Python 3.9+. The app is a [Gradio](https://gradio.app) UI in [`app.py`](app.py).
+
 ## Usage
 
 ```bash
